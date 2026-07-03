@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<link rel="icon" href="images/logo.png" type="image/png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>张磊的个人网站</title>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+    }
+
+    body{
+        background:#f8f5f2;
+        font-family:"微软雅黑",sans-serif;
+        line-height:1.7;
+    }
+    /* 顶部标题 */
+    .top{
+        background: linear-gradient(135deg, #FF9C5B, #ff7a30);
+        color:white;
+        text-align:center;
+        padding:50px 0;
+    }
+    /* 滚动字幕样式 */
+    .marquee{
+        background:#fff0e3;
+        color:#ff6b35;
+        font-size:15px;
+        padding:6px 0;
+        font-weight:bold;
+    }
+    /* 导航栏 */
+    .nav{
+        background:white;
+        padding:18px;
+        text-align:center;
+        box-shadow:0 2px 10px rgba(255,156,91,0.15);
+        position:sticky;
+        top:0;
+        z-index:99;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap:wrap;
+        gap:15px;
+    }
+    .nav img{
+        width:80px;
+        transition:0.3s;
+    }
+    .nav img:hover{
+        transform:scale(1.05);
+    }
+    .nav a{
+        margin:0 10px;
+        text-decoration:none;
+        color:#333;
+        font-size:16px;
+        font-weight:bold;
+        position:relative;
+        padding-bottom:5px;
+        transition:0.3s;
+    }
+    .nav a::after{
+        content:"";
+        position:absolute;
+        bottom:0;
+        left:0;
+        width:0;
+        height:2px;
+        background:#FF9C5B;
+        transition:0.3s;
+    }
+    .nav a:hover{
+        color:#FF9C5B;
+    }
+    .nav a:hover::after{
+        width:100%;
+    }
+    /* 内容区域 */
+    .container{
+        width:90%;
+        max-width:900px;
+        margin:40px auto;
+    }
+    .card{
+        background:white;
+        padding:35px;
+        margin-bottom:25px;
+        border-radius:12px;
+        box-shadow:0 4px 15px rgba(255,156,91,0.08);
+        transition:0.3s;
+    }
+    .card:hover{
+        transform:translateY(-5px);
+        box-shadow:0 6px 20px rgba(255,156,91,0.12);
+    }
+    .card h2{
+        color:#FF9C5B;
+        margin-bottom:18px;
+        border-left:5px solid #FF9C5B;
+        padding-left:12px;
+        font-size:20px;
+    }
+    .card p{
+        font-size:16px;
+        color:#444;
+        margin-bottom:10px;
+        line-height:1.8;
+    }
+    /* 底部 */
+    .footer{
+        background:#333;
+        color:white;
+        text-align:center;
+        padding:25px;
+        margin-top:40px;
+    }
+    /* 手机适配 */
+    @media (max-width:768px){
+        .nav a{
+            margin:5px;
+        }
+        .card{
+            padding:25px 20px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="top">
+    <h1>张磊的个人网站</h1>
+</div>
+
+<!-- ✅ 滚动字幕 -->
+<marquee class="marquee" scrollamount="6" direction="left">
+    欢迎来到我的个人网站！持续学习前端技术，不断更新作品与博客～
+</marquee>
+
+<div class="nav">
+  <img src="images/logo.png" alt="logo"> 
+  <a href="index.html">首页</a>
+  <a href="blog.html">我的博客</a>
+  <a href="works.html">我的作品</a>
+  <a href="resume.html">个人简历</a>
+  <a href="message.html">留言板</a>
+</div>
+
+<div class="container">
+    <div class="card" id="me">
+        <h2>自我介绍</h2>
+        <p>我是一名认真负责、乐于学习的学生，具备良好的学习能力和执行力，喜欢创作类工作，擅长将想法落地为具体的作品，同时也热衷于整理归纳各类信息与资源。</p>
+    </div>
+
+    <div class="card" id="skill">
+        <h2>个人技能</h2>
+        <p>✅ 网页制作基础（HTML/CSS/简单JS）</p>
+        <p>✅ 页面设计与排版（符合视觉美学）</p>
+        <p>✅ 视频、图片处理（剪映/PS/Canva等工具）</p>
+        <p>✅ 文档整理与内容排版优化</p>
+    </div>
+
+    <div class="card" id="hobby">
+        <h2>兴趣爱好</h2>
+        <p>🎮 游戏（休闲类/策略类）、🎵 音乐（流行/轻音乐）、📺 视频（科技/教程类）；</p>
+        <p>💻 钻研网页制作技巧、📋 整理各类资源与笔记。</p>
+    </div>
+
+    <div class="card" id="contact">
+        <h2>联系方式</h2>
+        <p>📞 电话：15377628634</p>
+        <p>📧 邮箱：2335862592@qq.com</p>
+        <p>💡 欢迎交流学习、合作相关的话题！</p>
+    </div>
+</div>
+
+<div class="footer">
+    张磊的个人网站 © 2026 | 用心做好每一件事
+</div>
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<link rel="icon" href="images/logo.png" type="image/png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我的作品 - 张磊的个人网站</title>
+<style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{margin:0;background:#fff9f4;font-family:微软雅黑;line-height:1.7;}
+    .top{background:#FF9C5B;color:white;text-align:center;padding:42px 0;}
+    .nav{background:white;padding:15px;text-align:center;box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+    .nav a{margin:0 16px;text-decoration:none;color:#333;font-weight:bold;}
+    .nav a:hover{color:#FF9C5B;}
+    .main{width:820px;margin:30px auto;background:white;padding:32px;border-radius:9px;box-shadow:0 2px 10px rgba(0,0,0,0.05);}
+    .main h2{color:#FF9C5B;margin-bottom:25px;border-left:5px solid #FF9C5B;padding-left:12px;}
+    .works-list{display:flex;flex-wrap:wrap;gap:25px;}
+    .work-item{width:calc(50% - 12.5px);border:1px solid #eee;border-radius:8px;padding:20px;transition:all 0.3s;}
+    .work-item:hover{box-shadow:0 3px 15px rgba(0,0,0,0.1);}
+    .work-item h3{color:#333;margin-bottom:10px;}
+    .work-item p{color:#666;font-size:14px;margin-bottom:15px;}
+    .work-type{display:inline-block;background:#fff9f4;color:#FF9C5B;padding:3px 10px;border-radius:4px;font-size:13px;}
+    .footer{background:#333;color:white;text-align:center;padding:20px;margin-top:30px;}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <h1>我的作品</h1>
+</div>
+
+<div class="nav">
+<img src="images/logo.png" width="100"> 
+  <a href="index.html">首页</a>
+  <a href="blog.html">我的博客</a>
+  <a href="works.html">我的作品</a>
+  <a href="resume.html">个人简历</a>
+  <a href="message.html">留言板</a>
+</div>
+
+<div class="main">
+  <h2>作品展示</h2>
+  <div class="works-list">
+    <div class="work-item">
+      <span class="work-type">网页制作</span>
+      <h3>个人网站首页（当前版本）</h3>
+      <p>使用HTML+CSS制作，包含导航栏、内容分区、响应式基础样式，完成个人信息展示核心功能。</p>
+      <p>技术：HTML5、CSS3、基础布局</p>
+    </div>
+    <div class="work-item">
+      <span class="work-type">图片处理</span>
+      <h3>日常风景修图合集</h3>
+      <p>使用修图工具对日常拍摄的风景照进行调色、裁剪、美化，提升画面质感，适配网页展示。</p>
+      <p>工具：PS、醒图（网页版）</p>
+    </div>
+    <div class="work-item">
+      <span class="work-type">视频剪辑</span>
+      <p>学习日常vlog剪辑</p>
+      <p>剪辑学习片段、生活碎片，添加字幕、背景音乐，控制时长与节奏，适合个人分享。</p>
+      <p>工具：剪映（电脑版）</p>
+    </div>
+    <div class="work-item">
+      <span class="work-type">网页设计</span>
+      <h3>简易博客页面原型</h3>
+      <p>设计博客页面的布局、配色方案，优化文章展示样式，提升阅读体验，适配个人博客功能。</p>
+      <p>技术：CSS布局、样式优化</p>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  张磊的个人网站 © 2026
+</div>
+
+</body>
+</html>

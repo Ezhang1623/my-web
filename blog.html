@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<link rel="icon" href="images/logo.png" type="image/png">
+<meta charset="UTF-8">
+<!-- 手机适配 -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>我的博客 - 张磊的个人网站</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background:#fff9f4; /* 浅米色，不刺眼、不是纯白 */
+    font-family:"微软雅黑", "思源黑体", sans-serif;
+    font-size:16px;
+    line-height:1.8;
+    color:#333;
+}
+.top{
+    background:#FF9C5B;
+    color:white;
+    text-align:center;
+    padding:42px 0;
+}
+.top h1 {
+    font-weight: normal;
+}
+.nav{
+    background:white;
+    padding:15px;
+    text-align:center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.06);
+}
+.nav img {
+    vertical-align: middle;
+    margin-right: 15px;
+}
+.nav a{
+    margin:0 16px;
+    text-decoration:none;
+    color:#333;
+    transition: 0.2s;
+}
+.nav a:hover {
+    color: #FF9C5B;
+}
+.main{
+    width:820px;
+    max-width: 96%;
+    margin:30px auto;
+    background:white;
+    padding:32px;
+    border-radius:9px;
+    box-shadow: 0 1px 10px rgba(0,0,0,0.04);
+}
+.article{
+    margin-bottom:30px;
+    padding-bottom:20px;
+    border-bottom:1px solid #eee;
+}
+/* 最后一篇文章去掉底部分割线 */
+.article:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+.article h3{
+    color:#FF9C5B;
+    margin-top:0;
+}
+.article .time{
+    color:#999;
+    font-size:14px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+.article p {
+    margin: 8px 0;
+}
+/* 统一文章图片样式 */
+.article-img {
+    width:100%;
+    max-width:600px;
+    border-radius:8px;
+    margin:10px 0;
+}
+.footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <h1>我的博客</h1>
+</div>
+
+<div class="nav">
+  <img src="images/logo.png" width="100" alt="网站logo"> 
+  <a href="index.html">首页</a>
+  <a href="blog.html">我的博客</a>
+  <a href="works.html">我的作品</a>
+  <a href="resume.html">个人简历</a>
+  <a href="message.html">留言板</a>
+</div>
+
+<div class="main">
+  <div class="article">
+    <h3>第一次学习制作网页</h3>
+    <div class="time">2026-04-20</div>
+    <p>今天终于完成了自己的第一个个人网站，从简单的标签开始，一步步做出了页面结构和样式，感觉特别有成就感。以后会继续学习更多前端知识，把网站做得更漂亮。</p>
+  </div>
+
+  <div class="article">
+    <h3>日常学习与生活记录</h3>
+    <div class="time">2026-04-19</div>
+    <p>最近在学习图片处理和简单的视频剪辑，发现这些技能和网页制作搭配起来特别好用，可以让自己的网站内容更丰富。</p>
+  </div>
+
+  <div class="article">
+    <h3>对前端的一些小感悟</h3>
+    <div class="time">2026-04-18</div>
+    <p>网页制作看起来简单，但细节很多。字体、颜色、间距都会影响整体效果，慢慢调整的过程也很有趣。</p>
+  </div>
+
+  <div class="article">
+    <h3>🎮 游戏日常</h3>
+    <span class="time">2026-04-20</span>
+    <img src="images/youxi.jpg" alt="游戏日常截图" class="article-img">
+    <p>闲暇休息的时候，最喜欢打开喜欢的游戏，放空自己、好好放松一下。不管是紧张刺激的对局、轻松治愈的休闲小游戏，还是和朋友联机开黑，每一段游戏时光都充满快乐。</p>
+    <p>赢了对局会开心好久，偶尔下饭操作、搞笑翻车，这些有趣的瞬间，都变成了生活里好玩的专属小回忆~</p>
+  </div>
+
+  <div class="article">
+    <h3>🍳 做饭日常</h3>
+    <span class="time">2026-04-20</span>
+    <img src="images/cook1.jpg" alt="我做的饭菜" class="article-img">
+    <p>空闲的时候，也很喜欢钻进厨房捣鼓美食。简单的家常菜、快手简餐，慢慢学着尝试更多新菜式，看着普通食材变成热气腾腾的美味，真的特别治愈。偶尔也会翻车踩坑，但大部分时候，吃到自己亲手做的饭菜，满足感直接拉满。</p>
+  </div>
+</div>
+
+<div class="footer">
+  张磊的个人网站 © 2026
+</div>
+
+</body>
+</html>
